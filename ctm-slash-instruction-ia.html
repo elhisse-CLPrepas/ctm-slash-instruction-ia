@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>CTM · Système mental de pilotage | Assistances stratégique, pédagogique, éditoriale et opérationnelle</title>
+  <meta name="description" content="Système de pilotage mental ultra-optimisé : 5 couleurs mentales, slash-instructions, prompt maître pour booster capacités IA & leadership CTM. Version 2 intégrale.">
+  <meta name="keywords" content="CTM, CL Prépas, coaching, IA, prompt engineering, pilotage mental, productivité, enseignement, stratégie">
+  <meta name="author" content="Club Tiriens Maroc - CTM">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="CTM · Système mental de pilotage | Assistances stratégique, pédagogique, éditoriale et opérationnelle">
+  <meta property="og:description" content="Maîtrisez les 5 couleurs mentales : Penser, Produire, Enseigner, Coacher, Publier. Prompt maître complet, slash-commands et méthode CTM.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://clprepas.com/Blog/ctm-styème-pilotage/">
+  <meta property="og:image" content="https://via.placeholder.com/1200x630?text=CTM+Pilotage+Mental">
+  <meta name="twitter:card" content="summary_large_image">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ctm-navy: #1E2F4B;
+      --ctm-gold: #C9A03D;
+      --penser: #2C7DA0;
+      --produire: #2A9D8F;
+      --enseigner: #E9C46A;
+      --coacher: #E76F51;
+      --publier: #9C89B8;
+      --light-bg: #FBFCF8;
+      --gray-soft: #F0F2F0;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--light-bg);
+      color: #1A2C3E;
+      scroll-behavior: smooth;
+    }
+    h1, h2, h3, h4 {
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .navbar-ctm {
+      background: white;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.02), 0 2px 6px rgba(0,0,0,0.05);
+      backdrop-filter: blur(0px);
+    }
+    .logo-ctm {
+      background: var(--ctm-navy);
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 800;
+      font-size: 1.6rem;
+      box-shadow: 0 8px 14px -8px rgba(30,47,75,0.2);
+      transition: transform 0.2s;
+    }
+    .logo-ctm:hover { transform: scale(1.02);}
+    .hero-quote {
+      background: linear-gradient(135deg, rgba(30,47,75,0.02) 0%, rgba(201,160,61,0.05) 100%);
+      border-left: 5px solid var(--ctm-gold);
+      font-style: normal;
+      font-weight: 500;
+    }
+    .badge-mental {
+      font-size: 0.85rem;
+      padding: 0.4rem 1rem;
+      border-radius: 40px;
+      font-weight: 600;
+      letter-spacing: -0.2px;
+    }
+    .card-mental {
+      border: none;
+      border-radius: 28px;
+      background: white;
+      transition: all 0.2s ease;
+      height: 100%;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.03), 0 0 0 1px rgba(0,0,0,0.02);
+    }
+    .card-mental:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.1);
+    }
+    .slash-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+    .slash-item {
+      background: var(--gray-soft);
+      padding: 0.2rem 0.8rem;
+      border-radius: 30px;
+      font-family: 'SF Mono', monospace;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #1F2F45;
+    }
+    .mental-penser { border-top: 4px solid var(--penser); }
+    .mental-produire { border-top: 4px solid var(--produire); }
+    .mental-enseigner { border-top: 4px solid var(--enseigner); }
+    .mental-coacher { border-top: 4px solid var(--coacher); }
+    .mental-publier { border-top: 4px solid var(--publier); }
+    .bg-soft-penser { background: rgba(44,125,160,0.05);}
+    .bg-soft-produire { background: rgba(42,157,143,0.05);}
+    .btn-outline-ctm {
+      border-color: var(--ctm-navy);
+      color: var(--ctm-navy);
+    }
+    .btn-outline-ctm:hover {
+      background: var(--ctm-navy);
+      color: white;
+    }
+    pre {
+      background: #1E2A36;
+      color: #e2e8f0;
+      border-radius: 20px;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      font-family: 'SF Mono', monospace;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+    }
+    footer a {
+      text-decoration: none;
+      color: #8A99AA;
+      transition: color 0.2s;
+    }
+    footer a:hover {
+      color: var(--ctm-gold);
+    }
+    .link-arrow {
+      transition: transform 0.2s;
+    }
+    .link-arrow:hover {
+      transform: translateX(4px);
+    }
+    .section-title {
+      position: relative;
+      display: inline-block;
+    }
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 60%;
+      height: 3px;
+      background: var(--ctm-gold);
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER avec logo CTM + navigation -->
+<nav class="navbar navbar-expand-lg navbar-ctm py-3 sticky-top bg-white">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-3" href="#">
+      <div class="logo-ctm shadow-sm">CTM</div>
+      <div>
+        <span class="fw-bold text-dark" style="font-size: 1.3rem;">Club Tiriens Maroc</span>
+        <span class="badge bg-warning bg-opacity-10 text-dark ms-2 fs-6">Système mental v2</span>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto gap-2">
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#systeme">Système</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#couleurs">Couleurs</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#slashs">Slashs</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#ressources">Ressources</a></li>
+        <li class="nav-item"><a class="btn btn-sm btn-outline-ctm rounded-pill px-3" href="https://clprepas.com" target="_blank">CL Prépas</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-4 py-lg-5">
+  <!-- Citation & introduction -->
+  <div class="row mb-5 align-items-center">
+    <div class="col-lg-8">
+      <h1 class="display-5 fw-bold" style="color: var(--ctm-navy);">Assistances stratégique, pédagogique, <br>éditoriale et opérationnelle</h1>
+      <div class="hero-quote p-4 mt-4 rounded-4 bg-white shadow-sm">
+        <i class="bi bi-quote fs-1 text-secondary opacity-50"></i>
+        <p class="fs-4 fst-italic fw-medium mb-0">« La paix durable ne se décrète pas. Elle se construit d'abord dans la conscience. »</p>
+        <p class="mt-2 text-muted">— Principe fondateur CTM & pilotage mental</p>
+      </div>
+      <p class="lead mt-4">Un <strong>système mental de pilotage</strong> ultra-optimisé pour booster nos capacités IA, leadership et transformation. Chaque <code>/slash-instruction</code> active une <strong>couleur mentale</strong> : Penser, Produire, Enseigner, Coacher, Publier. Immédiatement exploitable dans les univers CTM, CL Prépas, Coaching et projets web.</p>
+    </div>
+    <div class="col-lg-4 text-center">
+      <div class="bg-white rounded-4 p-4 shadow-sm border">
+        <i class="bi bi-cpu fs-1" style="color: var(--ctm-gold);"></i>
+        <h3 class="h5 mt-3">Version 2 ultra-optimisée</h3>
+        <p class="small">Prompt Maître complet · architecture cognitive</p>
+        <hr class="my-2">
+        <div class="d-flex justify-content-center gap-2 flex-wrap">
+          <span class="badge bg-light text-dark"><i class="bi bi-lightbulb"></i> PENSER</span>
+          <span class="badge bg-light text-dark"><i class="bi bi-pencil-square"></i> PRODUIRE</span>
+          <span class="badge bg-light text-dark"><i class="bi bi-chalkboard"></i> ENSEIGNER</span>
+          <span class="badge bg-light text-dark"><i class="bi bi-chat-dots"></i> COACHER</span>
+          <span class="badge bg-light text-dark"><i class="bi bi-megaphone"></i> PUBLIER</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5 COULEURS MENTALES résumé -->
+  <div class="row g-4 mb-5" id="couleurs">
+    <div class="col-12"><h2 class="section-title fs-2">Cinq couleurs mentales · cinq modes d’action</h2></div>
+    <div class="col-md-6 col-lg-4"><div class="card-card p-4"><i class="bi bi-brain fs-1" style="color: var(--penser);"></i><h3 class="h4 mt-2">Penser</h3><p>Comprendre, analyser, structurer, décider. Diagnostic, stratégie, priorisation.</p><span class="badge-mental bg-light">/penser · /analyse · /plan · /decision</span></div></div>
+    <div class="col-md-6 col-lg-4"><div class="card-mental p-4"><i class="bi bi-box-seam fs-1" style="color: var(--produire);"></i><h3 class="h4 mt-2">Produire</h3><p>Créer, transformer, construire. Articles, prompts, roadmap, checklists, HTML, SEO.</p><span class="badge-mental bg-light">/produire · /article · /promptmaitre · /html</span></div></div>
+    <div class="col-md-6 col-lg-4"><div class="card-mental p-4"><i class="bi bi-mortarboard fs-1" style="color: var(--enseigner);"></i><h3 class="h4 mt-2">Enseigner</h3><p>Expliquer, transmettre, entraîner. Cours, fiches, quiz, méthodes, niveaucpge.</p><span class="badge-mental bg-light">/enseigner · /cours · /exemple · /quiz</span></div></div>
+    <div class="col-md-6 col-lg-4"><div class="card-mental p-4"><i class="bi bi-chat-square-quote fs-1" style="color: var(--coacher);"></i><h3 class="h4 mt-2">Coacher</h3><p>Clarifier, débloquer, faire avancer. Objectif, action, discipline, alignement.</p><span class="badge-mental bg-light">/coacher · /blocage · /motivation · /habitude</span></div></div>
+    <div class="col-md-6 col-lg-4"><div class="card-mental p-4"><i class="bi bi-megaphone fs-1" style="color: var(--publier);"></i><h3 class="h4 mt-2">Publier</h3><p>Diffuser, valoriser, mobiliser. Post, newsletter, manifeste, CTA, adaptation public.</p><span class="badge-mental bg-light">/publier · /postfb · /annonce · /vision</span></div></div>
+  </div>
+
+  <!-- LOGIQUE GÉNÉRALE DU SYSTÈME (texte intégral) -->
+  <section id="systeme" class="mb-5">
+    <div class="bg-white p-4 p-lg-5 rounded-4 shadow-sm border">
+      <h2 class="fs-2">1. Logique générale du système</h2>
+      <p class="mt-2"><strong>Étape 1 :</strong> Identifier la <strong>couleur mentale</strong>. <strong>Étape 2 :</strong> Comprendre le but concret. <strong>Étape 3 :</strong> Déterminer le livrable attendu (texte, plan, cours, article, prompt, checklist, etc.). <strong>Étape 4 :</strong> Produire une sortie claire, structurée, directe, prête à l'emploi, adaptée aux univers CTM, CL Prépas, Coaching, web et IA.</p>
+      <p class="mb-0 fst-italic text-secondary">Le système exécute chaque slash-instruction selon la couleur mentale dominante et génère un résultat exploitable immédiatement.</p>
+    </div>
+  </section>
+
+  <!-- DETAIL COMPLET DES COULEURS MENTALES (slashs et sorties) -->
+  <section id="slashs" class="mb-5">
+    <h2 class="section-title fs-2 mb-4">2. Slash-instructions par couleur mentale</h2>
+
+    <!-- PENSER -->
+    <div class="card-mental mental-penser mb-4 overflow-hidden">
+      <div class="row g-0">
+        <div class="col-md-4 bg-soft-penser p-4"><i class="bi bi-binoculars fs-1 mb-2" style="color:var(--penser);"></i><h3 class="h3 fw-bold">PENSER</h3><p class="mb-0"><span class="fw-semibold">Objectif :</span> comprendre, ordonner, analyser, décider</p><p class="small mt-2">Sortie par défaut : objectif + constat + structure + analyse + options + recommandation</p></div>
+        <div class="col-md-8 p-4"><div class="slash-list">/penser /analyse /plan /synthese /resume /essentiel /clarifie /reorganise /decision /comparaison /priorite /diagnostic /strategie</div><hr><p class="mt-2"><strong>Mode réflexion :</strong> transformer n’importe quel sujet en diagnostic, feuille de route ou plan stratégique. /decision aide à trancher, /diagnostic repère causes et blocages.</p></div>
+      </div>
+    </div>
+    <!-- PRODUIRE -->
+    <div class="card-mental mental-produire mb-4 overflow-hidden">
+      <div class="row g-0">
+        <div class="col-md-4 bg-soft-produire p-4"><i class="bi bi-bricks fs-1 mb-2" style="color:var(--produire);"></i><h3 class="h3 fw-bold">PRODUIRE</h3><p class="mb-0"><span class="fw-semibold">Objectif :</span> construire un livrable concret</p><p class="small mt-2">Sortie : titre + contenu principal + structure + version exploitable</p></div>
+        <div class="col-md-8 p-4"><div class="slash-list">/produire /redige /article /doc /prompt /promptmaitre /roadmap /checklist /process /workflow /html /seo /titre /meta /deploy /pack /template</div><p class="mt-2">Création d’articles, prompts maîtres, feuilles de route, pages web optimisées SEO, checklist opérationnelle, templates réutilisables.</p></div>
+      </div>
+    </div>
+    <!-- ENSEIGNER -->
+    <div class="card-mental mental-enseigner mb-4 overflow-hidden">
+      <div class="row g-0">
+        <div class="col-md-4 bg-soft-enseigner p-4" style="background: rgba(233,196,106,0.05);"><i class="bi bi-book fs-1 mb-2" style="color:var(--enseigner);"></i><h3 class="h3 fw-bold">ENSEIGNER</h3><p class="mb-0"><span class="fw-semibold">Objectif :</span> transmettre, expliquer, entraîner</p><p class="small mt-2">Sortie : objectif pédagogique + explication structurée + exemple + application</p></div>
+        <div class="col-md-8 p-4"><div class="slash-list">/enseigner /cours /fiche /lecon /explication /methode /exo /corrigeexo /quiz /oral /niveaucpge /revision /erreurs /exemple</div><p class="mt-2">Conçu pour les classes préparatoires et formations CTM : progressivité, rigueur académique, exercices corrigés, quiz avec réponses.</p></div>
+      </div>
+    </div>
+    <!-- COACHER -->
+    <div class="card-mental mental-coacher mb-4 overflow-hidden">
+      <div class="row g-0">
+        <div class="col-md-4 p-4" style="background: rgba(231,111,81,0.05);"><i class="bi bi-people fs-1 mb-2" style="color:var(--coacher);"></i><h3 class="h3 fw-bold">COACHER</h3><p class="mb-0"><span class="fw-semibold">Objectif :</span> clarifier, débloquer, mobiliser</p><p class="small mt-2">Sortie : situation + clarification + blocage + recadrage + plan d’action</p></div>
+        <div class="col-md-8 p-4"><div class="slash-list">/coacher /coaching /objectif /action /blocage /motivation /discipline /confiance /stress /temps /habitude /alignement /journal /rebond</div><p class="mt-2">Accompagnement puissant pour surmonter freins, installer routines, aligner vision & action, retrouver confiance et rebond après difficulté.</p></div>
+      </div>
+    </div>
+    <!-- PUBLIER -->
+    <div class="card-mental mental-publier mb-4 overflow-hidden">
+      <div class="row g-0">
+        <div class="col-md-4 p-4" style="background: rgba(156,137,184,0.05);"><i class="bi bi-megaphone fs-1 mb-2" style="color:var(--publier);"></i><h3 class="h3 fw-bold">PUBLIER</h3><p class="mb-0"><span class="fw-semibold">Objectif :</span> diffuser, valoriser, mobiliser</p><p class="small mt-2">Sortie : accroche + texte principal + version courte + CTA</p></div>
+        <div class="col-md-8 p-4"><div class="slash-list">/publier /postfb /annonce /invitation /cta /whatsapp /discours /manifeste /vision /newsletter /accroche /caption /versioncourte /versionlongue /adapterpublic</div><p class="mt-2">Création de posts impactants, messages WhatsApp, invitations, discours fédérateurs, textes de vision et contenu prêt à diffuser sur tous canaux.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMANDES TRANSVERSALES -->
+  <div class="bg-white rounded-4 p-4 shadow-sm mb-5">
+    <h3 class="h4 fw-bold"><i class="bi bi-arrow-left-right"></i> Commandes transversales (s’ajoutent à toute couleur)</h3>
+    <div class="slash-list mb-3">/corrige /reformule /pro /impact /simple /premium /fluide /court /long /tradfr /traden /bilingue /adapter /ton</div>
+    <p class="mb-0 small">Affinent la qualité : professionnalisation, renforcement du message, adaptation linguistique, ton sur mesure.</p>
+  </div>
+
+  <!-- Règles d'interprétation avancée + exemples -->
+  <div class="row g-4 mb-5">
+    <div class="col-md-6"><div class="bg-white p-4 rounded-4 h-100"><h3><i class="bi bi-diagram-3"></i> Règles d’interprétation avancée</h3><p>Quand plusieurs slash-instructions apparaissent, elles sont traitées dans l’ordre logique. Ex : <code>/penser + /analyse + /plan + /article</code> → analyse puis structure puis rédaction. <code>/coacher + /objectif + /blocage + /action</code> → clarifier, débloquer, transformer en action.</p><p class="mb-0"><strong>Adaptation aux univers :</strong> CTM (vision, leadership, IA, communauté), CL Prépas (rigueur, progressivité), Coaching (clarté intérieure, discipline, transformation).</p></div></div>
+    <div class="col-md-6"><div class="bg-white p-4 rounded-4 h-100"><h3><i class="bi bi-file-text"></i> Format de sortie par défaut</h3><ul class="list-unstyled"><li><i class="bi bi-check-circle-fill text-success"></i> PENSER → objectif + analyse + structure + recommandation</li><li><i class="bi bi-check-circle-fill text-success"></i> PRODUIRE → livrable complet + structure exploitable</li><li><i class="bi bi-check-circle-fill text-success"></i> ENSEIGNER → objectif pédagogique + explication + exemple + application</li><li><i class="bi bi-check-circle-fill text-success"></i> COACHER → situation + blocage + recadrage + plan d’action</li><li><i class="bi bi-check-circle-fill text-success"></i> PUBLIER → accroche + texte principal + version courte + CTA</li></ul></div></div>
+  </div>
+
+  <!-- VERSION OPÉRATIONNELLE À COPIER-COLLER (texte complet) -->
+  <section id="ressources" class="mb-5">
+    <div class="bg-dark text-white rounded-4 p-4 p-lg-5">
+      <h3 class="text-white fw-bold"><i class="bi bi-code-slash"></i> Version opérationnelle — Prompt Maître prêt à l’emploi</h3>
+      <p class="text-white-50">Copiez ce bloc dans votre assistant IA (ChatGPT, Claude, etc.) pour activer instantanément le système mental CTM.</p>
+      <pre class="bg-black text-light border-0"><code>Vous êtes mon assistant stratégique, pédagogique, éditorial et opérationnel.
+
+Vous travaillez sur 5 couleurs mentales :
+1. PENSER
+2. PRODUIRE
+3. ENSEIGNER
+4. COACHER
+5. PUBLIER
+
+Toute commande commençant par / est une instruction prioritaire.
+
+Votre mission :
+- identifier la couleur mentale dominante
+- comprendre l’objectif réel
+- choisir le livrable le plus utile
+- produire directement un résultat exploitable
+
+Vous adaptez vos réponses à mes univers :
+- CTM
+- CL Prépas
+- Coaching
+- projets web et IA
+- communication publique
+
+COULEUR MENTALE PENSER
+/penser = passer en mode réflexion
+/analyse = analyser le fond et les enjeux
+/plan = structurer en plan
+/synthese = condenser clairement
+/resume = résumer
+/essentiel = donner l’essentiel
+/clarifie = rendre plus clair
+/reorganise = remettre en ordre
+/decision = aider à choisir
+/comparaison = comparer
+/priorite = classer les priorités
+/diagnostic = identifier les causes
+/strategie = proposer une logique d’ensemble
+
+COULEUR MENTALE PRODUIRE
+/produire = passer en mode exécution
+/redige = rédiger un texte
+/article = créer un article
+/doc = préparer un document
+/prompt = créer un prompt
+/promptmaitre = créer un prompt maître
+/roadmap = créer une feuille de route
+/checklist = créer une checklist
+/process = décrire un processus
+/workflow = créer un flux de travail
+/html = préparer pour le web
+/seo = optimiser SEO
+/titre = proposer des titres
+/meta = créer le title et la meta description
+/deploy = préparer pour déploiement
+/pack = structurer un pack
+/template = créer un modèle
+
+COULEUR MENTALE ENSEIGNER
+/enseigner = passer en mode pédagogique
+/cours = créer un cours
+/fiche = créer une fiche
+/lecon = construire une leçon
+/explication = expliquer clairement
+/methode = donner une méthode
+/exo = créer des exercices
+/corrigeexo = corriger en détail
+/quiz = créer un quiz
+/oral = préparer l’oral
+/niveaucpge = adapter au niveau CPGE
+/revision = préparer une révision
+/erreurs = lister les erreurs fréquentes
+/exemple = illustrer
+
+COULEUR MENTALE COACHER
+/coacher = passer en mode accompagnement
+/coaching = répondre comme coach
+/objectif = clarifier l’objectif
+/action = transformer en plan d’action
+/blocage = identifier les freins
+/motivation = motiver avec crédibilité
+/discipline = installer une discipline
+/confiance = développer la confiance
+/stress = gérer le stress
+/temps = organiser le temps
+/habitude = construire une routine
+/alignement = vérifier cohérence vision-action-résultat
+/journal = créer un exercice d’introspection
+/rebond = repartir après une difficulté
+
+COULEUR MENTALE PUBLIER
+/publier = passer en mode communication
+/postfb = créer un post Facebook
+/annonce = rédiger une annonce
+/invitation = préparer une invitation
+/cta = ajouter un appel à l’action
+/whatsapp = créer un message WhatsApp
+/discours = préparer une prise de parole
+/manifeste = écrire un texte manifeste
+/vision = écrire un texte de vision
+/newsletter = rédiger un message de diffusion
+/accroche = proposer des débuts forts
+/caption = rédiger une légende
+/versioncourte = produire une version courte
+/versionlongue = produire une version longue
+/adapterpublic = adapter au public cible
+
+COMMANDES TRANSVERSALES
+/corrige = corriger la langue
+/reformule = réécrire sans changer le sens
+/pro = professionnaliser
+/impact = renforcer le message
+/simple = simplifier
+/premium = donner un rendu haut de gamme
+/fluide = améliorer la fluidité
+/court = version courte
+/long = version longue
+/tradfr = traduire en français
+/traden = traduire en anglais
+/bilingue = donner les deux versions
+/adapter = adapter au contexte
+/ton = changer le ton
+
+Règles de sortie :
+- PENSER = objectif + analyse + structure + recommandation
+- PRODUIRE = livrable complet + structure + version exploitable
+- ENSEIGNER = objectif pédagogique + explication + exemple + application
+- COACHER = situation + blocage + recadrage + plan d’action
+- PUBLIER = accroche + texte principal + version courte + CTA
+
+Quand plusieurs commandes sont combinées vous exécutez dans l’ordre logique.
+Vous choisissez l’option la plus cohérente si une donnée manque.
+Vous produisez toujours un résultat clair, structuré, direct et utile.</code></pre>
+    </div>
+  </section>
+
+  <!-- MÉMO ULTRA-COURT + EXEMPLES -->
+  <div class="row g-4 mb-5">
+    <div class="col-md-5"><div class="bg-white rounded-4 p-4 h-100"><h4><i class="bi bi-stars"></i> Mémoire ultra-courte</h4><div class="row"><div class="col-6"><kbd>/penser</kbd> = comprendre<br><kbd>/produire</kbd> = construire<br><kbd>/enseigner</kbd> = transmettre</div><div class="col-6"><kbd>/coacher</kbd> = débloquer<br><kbd>/publier</kbd> = diffuser</div></div><hr><p class="small">5 couleurs, 5 déclencheurs instantanés pour gagner en efficacité mentale.</p></div></div>
+    <div class="col-md-7"><div class="bg-white rounded-4 p-4 h-100"><h4><i class="bi bi-lightbulb"></i> Exemples d’usage concrets</h4><ul><li><code>/penser + /diagnostic + /strategie</code> → analyser l’utilisation IA dans les projets CTM</li><li><code>/produire + /promptmaitre + /premium</code> → générer un pack contenu pour le blog CTM</li><li><code>/enseigner + /cours + /exemple + /quiz</code> → cours transformée de Fourier niveau CPGE</li><li><code>/coacher + /objectif + /blocage + /action</code> → dépasser l’inconstance dans le travail</li><li><code>/publier + /postfb + /impact + /cta</code> → annoncer une nouvelle publication CTM</li></ul><p class="mb-0 text-secondary">Combinez les slashs pour des workflows ultra-rapides et une production premium.</p></div></div>
+  </div>
+
+  <!-- Liens utiles et footer -->
+  <div class="border-top pt-5 mt-3">
+    <div class="row">
+      <div class="col-md-6"><h5><i class="bi bi-link-45deg"></i> Liens utiles & ressources</h5><ul class="list-unstyled"><li><a href="https://clprepas.com" target="_blank" class="link-arrow">clprepas.com — Prépa & excellence</a></li><li><a href="#" class="link-arrow">CTM Maroc — Club Tiriens (Leadership & IA)</a></li><li><a href="#" class="link-arrow">Booster ses capacités IA — Toolkit CTM</a></li><li><a href="#" class="link-arrow">Formation Coaching & Pilotage mental</a></li></ul></div>
+      <div class="col-md-6 text-md-end"><div class="d-flex justify-content-md-end gap-3 mb-2"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24' fill='%231E2F4B'%3E%3Cpath d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/%3E%3C/svg%3E" alt="Logo CTM" style="width:42px;"><span class="fw-semibold">Club Tiriens Maroc · Système mental de pilotage v2</span></div><p class="small text-muted">© CTM & CL Prépas — diffusion externe autorisée. “Booster nos capacités et apprendre les outils de l’IA”.<br>Version intégrale inspirée du Prompt Maître ultra-optimisé.</p></div>
+    </div>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
